@@ -100,6 +100,38 @@ Java, Node.js and LanguageTool change only with a new installer.
 The installers are not part of the releases. A first-time setup needs an installer,
 because it provides LanguageTool, Java and Node.js. The `.xpi` alone cannot check text.
 
+## How to install
+
+### Word, first time
+1. Close Word.
+2. Run `ProofreaderSetup.exe` and follow the steps.
+3. Open Word.
+
+### Firefox, first time
+1. Run `ProofreaderFirefoxSetup.exe` and follow the steps.
+2. On the last screen, leave **Add Proofreader to Firefox** ticked, if it is shown.
+3. Accept when Firefox asks to add it.
+
+If Firefox did not add it, download `proofreader.xpi` from the
+[latest release](https://github.com/JoesphK/proofreader-releases/releases/latest),
+drag it onto a Firefox window and accept.
+
+### Updating
+- **Word:** open Proofreader, then Settings, then **Check for updates**.
+- **Firefox:** updates by itself.
+
+You do not need the "Source code" files on a release page to install or update.
+
+### If you have lost an installer
+The installers are not on the releases page. Build them from the project folder
+(needs Inno Setup 6, a Java JDK and LanguageTool):
+
+- Word: `npm run installer`
+- Firefox: first save `proofreader.xpi` from the latest release into `build/firefox/`,
+  then run `npm run firefox:installer`
+
+The `.exe` files appear in the `build` folder.
+
 ## Licences
 
 Proofreader includes or uses these projects. Each remains under its own licence.
